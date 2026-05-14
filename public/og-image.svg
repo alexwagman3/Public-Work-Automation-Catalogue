@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" fill="#f8fafc">
+    <text x="80" y="220" font-size="68" font-weight="700">Zero-cost automation</text>
+    <text x="80" y="300" font-size="68" font-weight="700">recipes</text>
+    <text x="80" y="380" font-size="28" fill="#94a3b8">Copy-paste workflows for GitHub Actions, Apps Script,</text>
+    <text x="80" y="420" font-size="28" fill="#94a3b8">Vercel Cron, n8n, Val.town, and iOS Shortcuts.</text>
+    <g transform="translate(80,500)" font-size="22" font-weight="600">
+      <rect x="0" y="0" width="190" height="48" rx="24" fill="#4f46e5"/>
+      <text x="95" y="32" text-anchor="middle">35 recipes</text>
+      <rect x="210" y="0" width="160" height="48" rx="24" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+      <text x="290" y="32" text-anchor="middle" fill="#e2e8f0">MIT · free</text>
+    </g>
+  </g>
+</svg>
